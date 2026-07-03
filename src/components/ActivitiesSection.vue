@@ -54,8 +54,7 @@ const activities = [
 
     <div class="activities-grid">
       <div class="card activity" v-for="a in activities" :key="a.title">
-        <span class="icon">{{ a.icon }}</span>
-        <h3>{{ a.title }}</h3>
+        <h3>{{ a.title }} <span class="icon">{{ a.icon }}</span></h3>
         <p>{{ a.text }}</p>
       </div>
     </div>
@@ -70,9 +69,7 @@ const activities = [
 }
 
 .activity .icon {
-  font-size: 2rem;
-  display: block;
-  margin-bottom: 0.6rem;
+  font-size: 1.15rem;
 }
 
 .activity h3 {

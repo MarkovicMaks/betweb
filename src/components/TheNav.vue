@@ -22,7 +22,7 @@ function close() {
 <template>
   <header class="nav">
     <div class="nav-inner">
-      <a href="#hero" class="brand" @click="close">🌊 Maks More</a>
+      <a href="#hero" class="brand" @click="close"> Betina 2026</a>
       <button class="burger" @click="open = !open" :aria-expanded="open" aria-label="Izbornik">
         <span></span><span></span><span></span>
       </button>

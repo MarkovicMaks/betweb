@@ -4,7 +4,7 @@ const year = new Date().getFullYear()
 
 <template>
   <footer class="footer">
-    <p>Maks More — vidimo se u Betini  &copy; {{ year }}</p>
+    <p>Betina  &copy; {{ year }}</p>
   </footer>
 </template>
 
