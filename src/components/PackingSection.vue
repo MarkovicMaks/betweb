@@ -22,7 +22,6 @@ const funExtras = [
 
 <template>
   <section id="stvari" class="section">
-    <span class="eyebrow">Popis za pakiranje</span>
     <h2 class="section-title">Stvari za ponijeti</h2>
     <p class="section-lead">
       Posteljine ima dovoljno za sve, tako da ovdje samo popis stvari koje vrijedi

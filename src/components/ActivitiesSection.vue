@@ -1,9 +1,9 @@
 <script setup>
 const activities = [
   {
-    icon: '🕯️',
-    title: '10 Candles',
-    text: 'Horor TTRPG (Table Top Role Playing Game) koji traje maksimalno 4h. Vodit ćemo ga za više manjih grupa od 3-4 igrača — priča izgori zajedno sa svijećama.'
+    icon: '🌊',
+    title: 'Kupanje',
+    text: 'More je tu, pa ga iskoristimo — ujutro za razbuditi se, popodne za rashladiti se, a poneku večer i za noćno kupanje kad netko predloži.'
   },
   {
     icon: '🎲',
@@ -11,9 +11,9 @@ const activities = [
     text: 'Nosite svoje omiljene! Pošto nas je puno više nego što je maksimum za pojedine igre, ne ljutite se ako ne stignete igrati baš tu večer — na redu ste sutra.'
   },
   {
-    icon: '🏖️',
-    title: 'Izlet na Slanicu',
-    text: 'Treća najljepša plaža u Hrvatskoj, uz nju i napuštena vojna baza za istražiti. Plaža je pješčana i plitka — savršena za picigin. Šetnja traje tek 30-ak minuta.'
+    icon: '🍹',
+    title: 'Alkohol',
+    text: 'Već je na popisu za pakiranje, ali zaslužuje i vlastitu stavku u rasporedu — degustacije, igre uz piće ili samo pivo na terasi uz zalazak sunca.'
   },
   {
     icon: '🍺',
@@ -21,14 +21,19 @@ const activities = [
     text: 'Godišnji Beer Pong Turnir Betina! Čaše, loptice, uzbuđenje. Bili vi veteran ili novak — donesite svoju igru i borite se za titulu.'
   },
   {
-    icon: '🎳',
-    title: 'Boćanje',
-    text: 'Set za boćanje je tu, teren je spreman. Savjet: ponesite obranu za gležnjeve, ozljede se ipak događaju svake godine.'
+    icon: '🌴',
+    title: 'Chilanje',
+    text: 'Ponekad je najbolja aktivnost — ne raditi ništa. Ležaljka, hlad i nitko vas nigdje ne treba. Toplo preporučujemo barem jedan dan.'
   },
   {
-    icon: '🌙',
-    title: 'Ljuljačka & noćno kupanje',
-    text: 'Renovirana ljuljačka čeka u dvorištu, a pokojih večeri idemo i na noćno kupanje na plažu dalje od naselja — da ne mučimo previše susjede.'
+    icon: '🗺️',
+    title: 'Istraživanje otoka',
+    text: 'Murter nudi više od plaže ispred kuće — skoknite autom ili biciklom i otkrijte skrivene uvale, konobe i okolna sela.'
+  },
+  {
+    icon: '🧠',
+    title: 'PUB quiz',
+    text: 'Timski izazov s pitanjima iz svih kategorija — igra se u parovima ili manjim ekipama, uz simboličnu nagradu za pobjednike.'
   }
 ]
 </script>
