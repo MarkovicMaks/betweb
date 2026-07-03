@@ -34,6 +34,11 @@ const activities = [
     icon: '🧠',
     title: 'PUB quiz',
     text: 'Timski izazov s pitanjima iz svih kategorija — igra se u parovima ili manjim ekipama, uz simboličnu nagradu za pobjednike.'
+  },
+  {
+    icon: '🎳',
+    title: 'Boćanje',
+    text: 'Set za boćanje je tu, teren je spreman. Savjet: ponesite obranu za gležnjeve, ozljede se ipak događaju svake godine.'
   }
 ]
 </script>

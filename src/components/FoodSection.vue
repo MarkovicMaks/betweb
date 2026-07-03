@@ -11,14 +11,14 @@ const menu = [
     day: 'Utorak',
     num: 2,
     dish: 'Istarski Čušpajz',
-    desc: 'Guso varivo od kobasice, bažula i kukuruza.',
+    desc: 'Gusti varivo od kobasice, bažula i kukuruza.',
     tags: ['Varivo', 'Meso']
   },
   {
     day: 'Srijeda',
     num: 3,
     dish: 'Roštilj Dan',
-    desc: 'Ćevapi i pljeskavice od Girnina, uz ajvar.',
+    desc: 'Ćevapi i pljeskavice od Girnina, uz ajvar i svježi kruh.',
     tags: ['Meso']
   },
   {
@@ -39,14 +39,14 @@ const menu = [
     day: 'Subota',
     num: 6,
     dish: 'Tuna Salata',
-    desc: 'Tuna, kukuruz, kiseli krastavci, kapari.',
+    desc: 'Tuna, kukuruz, jaja, kapari — uz svježi kruh.',
     tags: ['Salata', 'Riba']
   },
   {
     day: 'Nedjelja',
     num: 7,
     dish: 'Rižoto',
-    desc: 'Kremasti rižoto s povrćem.',
+    desc: 'Kremasti rižoto s povrćem i parmezanom.',
     tags: ['Riža', 'Povrće']
   }
 ]
