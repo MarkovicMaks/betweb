@@ -2,7 +2,7 @@
 const activities = [
   {
     icon: '🌊',
-    title: 'Kupanje',
+    title: 'Kupanac',
     text: 'More je tu, pa ga iskoristimo — ujutro za razbuditi se, popodne za rashladiti se, a poneku večer i za noćno kupanje kad netko predloži.'
   },
   {

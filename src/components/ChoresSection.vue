@@ -42,13 +42,6 @@ const rows = [
         </tbody>
       </table>
     </div>
-
-    <p class="footnote">
-      *Osobe pod "Generalno" nisu službeni čistači — ali očekujemo od svih da pomognu
-      s čišćenjem kad zatreba.<br />
-      **Enforcement = osoba zadužena da nas sve podsjeti da smo nešto obećali
-      pospremiti.
-    </p>
   </section>
 </template>
 

@@ -7,7 +7,8 @@
       "Bash(ls -la \"/c/Users/Korisnik/Desktop/betweb\" 2>&1; rm -f /c/Users/Korisnik/Desktop/betweb_pdf_dump.txt)",
       "Bash(npm run *)",
       "mcp__Claude_Preview__preview_start",
-      "Bash(cp \"C:\\\\Users\\\\Korisnik\\\\Downloads\\\\Copy of Copy of Betina tlocrt.svg\" \"C:\\\\Users\\\\Korisnik\\\\Desktop\\\\betweb\\\\public\\\\tlocrt.svg\" && ls -la \"C:\\\\Users\\\\Korisnik\\\\Desktop\\\\betweb\\\\public\")"
+      "Bash(cp \"C:\\\\Users\\\\Korisnik\\\\Downloads\\\\Copy of Copy of Betina tlocrt.svg\" \"C:\\\\Users\\\\Korisnik\\\\Desktop\\\\betweb\\\\public\\\\tlocrt.svg\" && ls -la \"C:\\\\Users\\\\Korisnik\\\\Desktop\\\\betweb\\\\public\")",
+      "Bash(npm info *)"
     ]
   }
 }

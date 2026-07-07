@@ -28,8 +28,9 @@ body {
   color: var(--ink);
   background: var(--sand-light);
   background-image:
-    radial-gradient(circle at 15% 10%, rgba(127, 200, 217, 0.25), transparent 40%),
-    radial-gradient(circle at 90% 5%, rgba(244, 201, 93, 0.2), transparent 35%);
+    radial-gradient(circle 500px at 15% 0px, rgba(127, 200, 217, 0.25), transparent),
+    radial-gradient(circle 450px at 90% 0px, rgba(244, 201, 93, 0.2), transparent);
+  background-repeat: no-repeat;
   -webkit-font-smoothing: antialiased;
 }
 
