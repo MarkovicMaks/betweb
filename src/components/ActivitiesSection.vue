@@ -45,7 +45,6 @@ const activities = [
 
 <template>
   <section id="aktivnosti" class="section section-alt">
-    <span class="eyebrow">Što nas čeka</span>
     <h2 class="section-title">Aktivnosti</h2>
     <p class="section-lead">
       Pripremljeno je puno stvari, vjerojatno nećemo stići sve — ali ako želite nešto

@@ -114,7 +114,6 @@ function toggleActive(i) {
 
 <template>
   <section id="prehrana" class="section section-alt">
-    <span class="eyebrow">Ručkovi</span>
     <h2 class="section-title">Prehrana</h2>
     <p class="section-lead">
       Okvirni jelovnik za ručkove — kuhari će se dogovoriti oko točnog rasporeda i
@@ -122,8 +121,6 @@ function toggleActive(i) {
       ponesite <strong>20 € u kešu</strong> po osobi za osnovne namirnice, ostalo se
       nadoplaćuje po potrebi.
     </p>
-    <p class="wheel-hint">Pređi mišem (ili dodirni) segment kruga za ručak tog dana.</p>
-
     <div class="wheel-outer">
       <div class="wheel-wrap">
         <svg viewBox="0 0 100 100" class="wheel-svg">
@@ -198,7 +195,7 @@ function toggleActive(i) {
 .wheel-outer {
   display: flex;
   justify-content: center;
-  padding: 150px 0;
+  padding: 40px 0;
 }
 
 .wheel-wrap {

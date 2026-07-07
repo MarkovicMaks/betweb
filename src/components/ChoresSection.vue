@@ -19,7 +19,6 @@ const rows = [
 
 <template>
   <section id="poslovi" class="section">
-    <span class="eyebrow">Podjela obaveza</span>
     <h2 class="section-title">Raspored poslova</h2>
     <p class="section-lead">
       Trudili smo se svima dodijeliti poslove koje su htjeli — nitko nije dobio nešto
