@@ -3,53 +3,53 @@ import { ref } from 'vue'
 
 const menu = [
   {
-    day: 'Ponedjeljak',
-    num: 1,
-    dish: 'Bolonjez s Tjesteninom',
-    desc: 'Klasični bolonjez, polako kuhan na niskoj vatri.',
-    tags: ['Tjestenina', 'Meso']
-  },
-  {
-    day: 'Utorak',
-    num: 2,
-    dish: 'Istarski Čušpajz',
-    desc: 'Gusti varivo od kobasice, bažula i kukuruza.',
-    tags: ['Varivo', 'Meso']
-  },
-  {
-    day: 'Srijeda',
-    num: 3,
-    dish: 'Roštilj Dan',
-    desc: 'Ćevapi i pljeskavice od Girnina, uz ajvar i svježi kruh.',
-    tags: ['Meso']
-  },
-  {
-    day: 'Četvrtak',
-    num: 4,
-    dish: 'Sataraš s Tjesteninom',
-    desc: 'Umak od paprike, rajčice i luka na maslinovom ulju.',
-    tags: ['Tjestenina', 'Povrće']
-  },
-  {
-    day: 'Petak',
-    num: 5,
-    dish: 'Riba na Gradelama',
-    desc: 'Svježa lokalna riba s gradela, ovisi o ulovu tog dana.',
-    tags: ['Riba', 'Ovisi o ulovu']
-  },
-  {
     day: 'Subota',
-    num: 6,
+    num: 1,
     dish: 'Tuna Salata',
     desc: 'Tuna, kukuruz, jaja, kapari — uz svježi kruh.',
     tags: ['Salata', 'Riba']
   },
   {
     day: 'Nedjelja',
-    num: 7,
+    num: 2,
     dish: 'Rižoto',
     desc: 'Kremasti rižoto s povrćem i parmezanom.',
     tags: ['Riža', 'Povrće']
+  },
+  {
+    day: 'Ponedjeljak',
+    num: 3,
+    dish: 'Bolonjez s Tjesteninom',
+    desc: 'Klasični bolonjez, polako kuhan na niskoj vatri.',
+    tags: ['Tjestenina', 'Meso']
+  },
+  {
+    day: 'Utorak',
+    num: 4,
+    dish: 'Istarski Čušpajz',
+    desc: 'Gusti varivo od kobasice, bažula i kukuruza.',
+    tags: ['Varivo', 'Meso']
+  },
+  {
+    day: 'Srijeda',
+    num: 5,
+    dish: 'Roštilj Dan',
+    desc: 'Ćevapi i pljeskavice od Girnina, uz ajvar i svježi kruh.',
+    tags: ['Meso']
+  },
+  {
+    day: 'Četvrtak',
+    num: 6,
+    dish: 'Sataraš s Tjesteninom',
+    desc: 'Umak od paprike, rajčice i luka na maslinovom ulju.',
+    tags: ['Tjestenina', 'Povrće']
+  },
+  {
+    day: 'Petak',
+    num: 7,
+    dish: 'Riba na Gradelama',
+    desc: 'Svježa lokalna riba s gradela, ovisi o ulovu tog dana.',
+    tags: ['Riba', 'Ovisi o ulovu']
   }
 ]
 
@@ -263,6 +263,7 @@ function toggleActive(i) {
   text-align: center;
   padding: 0.5rem;
   pointer-events: none;
+  z-index: 2;
 }
 
 .hub-num {
