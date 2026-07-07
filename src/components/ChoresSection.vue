@@ -39,9 +39,7 @@ const rows = [
 </template>
 
 <style scoped>
-.footnote {
-  margin-top: 1.2rem;
-  font-size: 0.85rem;
-  color: var(--ink-soft);
+.check-head {
+  text-align: center;
 }
 </style>
