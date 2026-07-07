@@ -1,19 +1,12 @@
 <script setup>
-const columns = ['Kuhanje', 'Suđe', 'Čiščenje', 'Bankari']
+const columns = ['Kuhanje', 'Suđe', 'Bankari',]
 
 const rows = [
-  { name: 'Klara Pauletić', marks: [false, true, false, false, false, false] },
-  { name: 'Vito Čakalo', marks: [true, false, false, false, false, false] },
-  { name: 'Adrian Pavelić', marks: [false, false, false, true, false, false] },
-  { name: 'Dorian Bager', marks: [false, false, true, false, false, false] },
-  { name: 'Matej Sitarić', marks: [false, false, false, false, true, false] },
-  { name: 'Vinko Milotić', marks: [false, true, false, false, false, false] },
-  { name: 'Nikola Dolić', marks: [false, false, false, false, false, true] },
-  { name: 'Ana-Marija Klekovec', marks: [true, false, false, false, false, false] },
-  { name: 'Karlo Marćetić', marks: [false, false, false, true, false, false] },
-  { name: 'Paula Škaro', marks: [false, true, false, false, true, false] },
-  { name: 'Vilim Šmic', marks: [false, false, true, false, false, false] },
-  { name: 'Lea Brom', marks: [true, false, false, false, false, false] }
+  { name: 'Adrian Pavelić', marks: [false, true, false, ] },
+  { name: 'Matej Sitarić', marks: [false, false, true, ] },
+  { name: 'Nikola Dolić', marks: [false, true, false, ] },
+  { name: 'Ana-Marija Klekovec', marks: [false, false, true, ] },
+  { name: 'Karlo Marćetić', marks: [true, false, false, ] },
 ]
 </script>
 
@@ -31,7 +24,7 @@ const rows = [
         <thead>
           <tr>
             <th>Ime</th>
-            <th v-for="c in columns" :key="c">{{ c }}</th>
+            <th v-for="c in columns" :key="c" class="check-head">{{ c }}</th>
           </tr>
         </thead>
         <tbody>
