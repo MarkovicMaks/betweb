@@ -1,48 +1,43 @@
 <script setup>
-const essentials = [
+import { ref } from 'vue'
+
+const items = [
   'Stvari za plažu (ručnik, kupaći, naočale)',
+  'Alkohol ',
   'Dobre tenisice — nećete svugdje moći u japankama',
-  'Barem jedan komad tople odjeće (zna postati hladno za vrijeme oluje)',
+  'Jedan komad tople odjeće (zna postati hladno za vrijeme oluje)',
   'Ručnik za tuširanje',
+  'Alkohol ',
+  'Lufti za plažu',
+  'Sexy kupaće (samo za muške, ostali nose normalne badiće)',
+  'Društvene igre — donesite svoje omiljene',
+  'Kockice za D&D / 10 Candles',
+  'Alkohol (da, opet je na popisu — uvijek nedostaje)',
+  'Obranu za gležnjeve (boćanje je opasniji sport nego što izgleda)',
   'Krema za sunčanje (ozbiljno, ne zaboravite)',
   'Osobni lijekovi, ako nešto redovito pijete'
 ]
 
-const funExtras = [
-  'Alkohol (da, opet je na popisu — uvijek nedostaje)',
-  'Sexy kupaće (samo za muške, ostali nose normalne badiće)',
-  'Lufti za plažu',
-  'Društvene igre — donesite svoje omiljene',
-  'Kockice za D&D / 10 Candles',
-  'Vodene pištolje — rat će se dogoditi, pripremite se',
-  'Travu, ako ste griješnici',
-  'Obranu za gležnjeve (boćanje je opasniji sport nego što izgleda)'
-]
+const checked = ref(items.map(() => false))
 </script>
 
 <template>
   <section id="stvari" class="section">
-    <span class="eyebrow">Popis za pakiranje</span>
     <h2 class="section-title">Stvari za ponijeti</h2>
     <p class="section-lead">
       Posteljine ima dovoljno za sve, tako da ovdje samo popis stvari koje vrijedi
       strpati u torbu. Nisu sve stavke obavezne (osim jedne — vidi dolje).
     </p>
 
-    <div class="packing-grid">
-      <div class="card">
-        <h3>Osnovno</h3>
-        <ul>
-          <li v-for="item in essentials" :key="item">{{ item }}</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h3>Za pravu atmosferu 🎉</h3>
-        <ul>
-          <li v-for="item in funExtras" :key="item">{{ item }}</li>
-        </ul>
-      </div>
+    <div class="card packing-card">
+      <ul class="packing-list">
+        <li v-for="(item, i) in items" :key="i">
+          <label :class="{ checked: checked[i] }">
+            <input type="checkbox" v-model="checked[i]" />
+            <span>{{ item }}</span>
+          </label>
+        </li>
+      </ul>
     </div>
 
     <div class="mandatory">
@@ -53,15 +48,49 @@ const funExtras = [
 </template>
 
 <style scoped>
-.packing-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
+.packing-card {
   margin-bottom: 2rem;
 }
 
-.card h3 {
-  margin-bottom: 0.8rem;
+.packing-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 2;
+  column-gap: 2rem;
+}
+
+.packing-list li {
+  break-inside: avoid;
+}
+
+.packing-list label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px dashed rgba(11, 79, 108, 0.12);
+  cursor: pointer;
+}
+
+.packing-list li:last-child label {
+  border-bottom: none;
+}
+
+.packing-list input[type='checkbox'] {
+  flex-shrink: 0;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.15rem;
+  accent-color: var(--coral);
+  cursor: pointer;
+}
+
+.packing-list label.checked span {
+  color: var(--ink-soft);
+  text-decoration: line-through;
+  text-decoration-color: var(--coral);
+  opacity: 0.7;
 }
 
 .mandatory {
@@ -86,8 +115,8 @@ const funExtras = [
 }
 
 @media (max-width: 780px) {
-  .packing-grid {
-    grid-template-columns: 1fr;
+  .packing-list {
+    columns: 1;
   }
 }
 </style>

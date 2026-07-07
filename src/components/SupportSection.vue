@@ -4,7 +4,6 @@ const phone = '091 136 99 42'
 
 <template>
   <section id="kontakt" class="section">
-    <span class="eyebrow">Trebate pomoć?</span>
     <h2 class="section-title">Customer support</h2>
 
     <div class="card support-card">

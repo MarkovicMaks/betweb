@@ -9,7 +9,6 @@ const busInfo = [
 
 <template>
   <section id="transport" class="section">
-    <span class="eyebrow">Kako do Betine</span>
     <h2 class="section-title">Transport</h2>
     <p class="section-lead">
       Domaćin stiže ranije da sve pripremi prije dolaska ekipe, tako da se za prijevoz
